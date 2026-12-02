@@ -9,6 +9,7 @@ import {
   Code2,
   Layout,
   Radio,
+  ArrowUpRight,
   type LucideIcon,
 } from "lucide-react";
 import { MagicCard } from "@/components/ui/magic-card";
@@ -424,6 +425,22 @@ export function OverviewSection({
                       <p className="text-slate-600 text-xs sm:text-sm leading-relaxed font-roboto max-w-sm text-center [text-wrap:pretty]">
                         {item.description}
                       </p>
+
+                      {/* Bubbles to the card's onClick, so no handler needed here */}
+                      {canOpen && (
+                        <button
+                          type="button"
+                          aria-label={`View ${item.title} work`}
+                          className="group/btn mt-6 sm:mt-8 flex items-center gap-1 cursor-pointer"
+                        >
+                          <span className="h-11 px-6 rounded-full bg-[#253BFF] text-white font-funnel text-sm font-semibold flex items-center transition-colors group-hover/btn:bg-[#1627C4]">
+                            View work
+                          </span>
+                          <span className="w-11 h-11 rounded-full bg-[#253BFF] text-white flex items-center justify-center transition-all group-hover/btn:bg-[#1627C4] group-hover/btn:rotate-45">
+                            <ArrowUpRight className="w-5 h-5" />
+                          </span>
+                        </button>
+                      )}
                     </div>
                   </MagicCard>
                 </motion.div>

@@ -2,16 +2,14 @@ import { Marquee } from "@/components/ui/marquee";
 import { DiaTextReveal } from "@/components/ui/dia-text-reveal";
 
 const SPONSOR_LOGOS = [
-  { name: "EA FC Mobile", src: "/logos/sponsors/1.png" },
-  { name: "Ananas", src: "/logos/sponsors/2.png" },
-  { name: "On Sports", src: "/logos/sponsors/3.png" },
-  { name: "Akala", src: "/logos/sponsors/4.png" },
+  { name: "On Sports", src: "/logos/sponsors/1.png" },
+  { name: "EA Sports FIFA 23", src: "/logos/sponsors/2.png" },
   { name: "XM", src: "/logos/sponsors/5.png" },
-  { name: "Sponsor 6", src: "/logos/sponsors/6.png" },
+  { name: "Akala", src: "/logos/sponsors/6.png" },
   { name: "Sponsor 7", src: "/logos/sponsors/7.png" },
-  { name: "Sponsor 8", src: "/logos/sponsors/8.png" },
+  { name: "Neymar Sport", src: "/logos/sponsors/8.png" },
   { name: "The Sporting News", src: "/logos/sponsors/9.png" },
-  { name: "Neymar Sport", src: "/logos/sponsors/10.png" },
+  { name: "FIFA World Cup 2026", src: "/logos/sponsors/10.png" },
 ];
 
 interface PartnerSectionProps {
